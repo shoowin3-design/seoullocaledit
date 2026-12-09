@@ -1,0 +1,9 @@
+# ads.txt — authorized digital sellers
+#
+# Before publishing, replace the placeholder below with the line Google AdSense
+# gives you in AdSense > Account > Sites > ads.txt. It looks like:
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+#
+# The file is intentionally comment-only until a real publisher ID exists.
+# Google treats an invalid or invented publisher ID as an error, not a placeholder.

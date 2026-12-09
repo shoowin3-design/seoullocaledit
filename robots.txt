@@ -1,0 +1,8 @@
+# robots.txt for Seoul & Beyond
+User-agent: *
+Allow: /
+
+# Block nothing important, but keep the 404 page out of the index.
+Disallow: /404.html
+
+Sitemap: https://seoullocaledit.com/sitemap.xml
