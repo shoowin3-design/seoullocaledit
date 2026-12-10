@@ -71,6 +71,12 @@
       excerpt: 'Han River ramyeon, Bukchon at 8am, Seongsu and Hongdae — a realistic 72-hour route.'
     },
     {
+      title: 'Seoul’s K-drama filming locations, scene by scene',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/seoul-kdrama-filming-locations-guide.html',
+      excerpt: 'Gyeongbokgung, Bukchon, the Deoksugung stone wall, Namsan and Jamsu Bridge — exits, hours and 2026 visitor rules.'
+    },
+    {
       title: 'How to get around Korea in 2026: T-money, Climate Card, KTX and the apps that matter',
       category: 'Travel Essentials',
       url: 'articles/korea-transport-tmoney-ktx-apps-2026.html',
