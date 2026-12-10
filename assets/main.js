@@ -89,6 +89,12 @@
       excerpt: 'Gwangjang, Mangwon, Tongin and Namdaemun — what to order and what to pay.'
     },
     {
+      title: 'Korean BBQ in Seoul: the cuts, the rules, the right order',
+      category: 'Local Eats',
+      url: 'articles/seoul-korean-bbq-guide-ordering-etiquette.html',
+      excerpt: 'Samgyeopsal, moksal and galmaegisal explained, the two-serving rule, Mapo and Majang-dong, and what a table costs in 2026.'
+    },
+    {
       title: 'Olive Young must-buys, pharmacy staples and the instant tax refund',
       category: 'Beauty & Shopping',
       url: 'articles/olive-young-must-buys-and-tax-refund.html',
