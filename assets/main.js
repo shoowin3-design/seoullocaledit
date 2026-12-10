@@ -68,7 +68,7 @@
       title: 'A 3-day Seoul itinerary for K-pop and K-drama fans',
       category: 'K-Pop & K-Drama',
       url: 'articles/first-time-seoul-kpop-kdrama-itinerary.html',
-      excerpt: 'Han River ramyeon, Bukchon at 8am, Seongsu and Hongdae — a realistic 72-hour route.'
+      excerpt: 'Han River ramyeon, the Bukchon lanes, Seongsu and Hongdae — a realistic 72-hour route.'
     },
     {
       title: 'Seoul’s K-drama filming locations, scene by scene',
