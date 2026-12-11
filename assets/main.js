@@ -101,6 +101,12 @@
       excerpt: 'The e-Arrival Card, Terminal 1 vs 2, AREX fares, limousine and night buses, taxi prices and the last train.'
     },
     {
+      title: 'Suwon Hwaseong: a day trip inside the walls',
+      category: 'Neighborhoods',
+      url: 'articles/suwon-hwaseong-day-trip-from-seoul.html',
+      excerpt: 'Subway, train and bus fares, the palace and its 11:00 performance, the 5.74km wall loop, archery, the fortress trolley, wang-galbi and the last train home.'
+    },
+    {
       title: 'Olive Young must-buys, pharmacy staples and the instant tax refund',
       category: 'Beauty & Shopping',
       url: 'articles/olive-young-must-buys-and-tax-refund.html',
