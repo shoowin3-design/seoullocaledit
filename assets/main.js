@@ -95,6 +95,12 @@
       excerpt: 'Samgyeopsal, moksal and galmaegisal explained, the two-serving rule, Mapo and Majang-dong, and what a table costs in 2026.'
     },
     {
+      title: 'Incheon Airport to Seoul: the arrival-day guide',
+      category: 'Travel Essentials',
+      url: 'articles/incheon-airport-to-seoul-arrival-guide.html',
+      excerpt: 'The e-Arrival Card, Terminal 1 vs 2, AREX fares, limousine and night buses, taxi prices and the last train.'
+    },
+    {
       title: 'Olive Young must-buys, pharmacy staples and the instant tax refund',
       category: 'Beauty & Shopping',
       url: 'articles/olive-young-must-buys-and-tax-refund.html',
