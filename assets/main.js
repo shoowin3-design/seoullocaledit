@@ -107,6 +107,12 @@
       excerpt: 'Subway, train and bus fares, the palace and its 11:00 performance, the 5.74km wall loop, archery, the fortress trolley, wang-galbi and the last train home.'
     },
     {
+      title: 'Seoul in winter: how the cold rewrites the day',
+      category: 'Seasons & Winter',
+      url: 'articles/seoul-winter-guide-december-february.html',
+      excerpt: 'December to February temperatures and sunset times, the 1,000-won Seoul Plaza rink, the lantern festival and Christmas markets, palace winter hours, jjimjilbangs and street-food prices.'
+    },
+    {
       title: 'Olive Young must-buys, pharmacy staples and the instant tax refund',
       category: 'Beauty & Shopping',
       url: 'articles/olive-young-must-buys-and-tax-refund.html',
