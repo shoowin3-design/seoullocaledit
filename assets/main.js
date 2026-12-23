@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Korean fried chicken in Seoul: chimaek, chains, Han River delivery and how to order',
+      category: 'Local Eats',
+      url: 'articles/korean-fried-chicken-chimaek-seoul-guide.html',
+      excerpt: 'Korean fried chicken in Seoul in 2026: huraideu, yangnyeom, ganjang, honey combo and the rest, what one chicken weighs, five chains\u2019 store prices from 17,900 to 25,000 won, ordering on Baemin or Shuttle Delivery, the 17 Han River delivery zones, Korean phrases, costs and mistakes.'
+    },
+    {
       title: 'Changgyeonggung, Jongmyo and Seosulla-gil: Seoul\u2019s quieter royal loop',
       category: 'K-Pop & K-Drama',
       url: 'articles/changgyeonggung-jongmyo-seosulla-gil-guide.html',
