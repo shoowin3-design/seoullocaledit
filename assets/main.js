@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seoul subway guide: fares, Line 9 express, transfers, last trains and rush hour',
+      category: 'Travel Essentials',
+      url: 'articles/seoul-subway-guide-fares-transfers-express-lines.html',
+      excerpt: 'Seoul\u2019s subway in 2026: the \u20a91,550 card fare and \u20a91,650 single-use ticket, the 15-minute re-entry rule, the October 2026 Climate Card change, Line 9\u2019s express train, the longest transfers, rush hour, last trains by station, lifts, lockers and toilets.'
+    },
+    {
       title: 'Korean fried chicken in Seoul: chimaek, chains, Han River delivery and how to order',
       category: 'Local Eats',
       url: 'articles/korean-fried-chicken-chimaek-seoul-guide.html',
