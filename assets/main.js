@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Hongdae, Yeonnam-dong and Mangwon: a day across west Seoul',
+      category: 'Neighborhoods',
+      url: 'articles/hongdae-yeonnam-mangwon-west-seoul-guide.html',
+      excerpt: 'West Seoul in one day: Hongdae\u2019s walking street and its four busking zones under the 2026 lottery rules, Yeonnam-dong and the Gyeongui Line Forest Park, Mangwon Market stalls and prices, Mangnidan-gil, Mangwon Hangang Park, Seoul Battleship Park, the Hangang Bus winter timetable, exits and costs.'
+    },
+    {
       title: 'Seoul subway guide: fares, Line 9 express, transfers, last trains and rush hour',
       category: 'Travel Essentials',
       url: 'articles/seoul-subway-guide-fares-transfers-express-lines.html',
