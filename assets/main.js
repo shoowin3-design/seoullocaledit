@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Korean noodles in Seoul: naengmyeon, kalguksu, jajangmyeon and how to order',
+      category: 'Local Eats',
+      url: 'articles/seoul-korean-noodles-guide-naengmyeon-kalguksu-jajangmyeon.html',
+      excerpt: 'Korean noodles in Seoul in 2026: Pyongyang and Hamhung naengmyeon houses (Woo Lae Oak, Eulmildae, Pildong Myeonok, Ojangdong), Myeongdong Kyoja, Namdaemun and Gwangjang market kalguksu, jajangmyeon and jjamppong prices, kongguksu, makguksu, Han River ramyeon, Chamgagyeok averages and ordering phrases.'
+    },
+    {
       title: 'Seoul’s temples and templestay guide: Jogyesa, Jingwansa, Bongeunsa and how to visit respectfully',
       category: 'K-Pop & K-Drama',
       url: 'articles/seoul-temples-templestay-etiquette-guide.html',
