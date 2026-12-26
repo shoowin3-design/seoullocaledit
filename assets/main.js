@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seoul’s temples and templestay guide: Jogyesa, Jingwansa, Bongeunsa and how to visit respectfully',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/seoul-temples-templestay-etiquette-guide.html',
+      excerpt: 'Seoul temples and templestay: Jogyesa, Bongeunsa, Jingwansa, Hwagyesa and Gilsangsa, how to visit respectfully, day and overnight programmes and 2026–27 prices, free tea with a monk, booking and refunds, lantern season and what a day or night costs.'
+    },
+    {
       title: 'Seoul in spring: cherry blossoms, timing, crowd strategy and packing',
       category: 'Beauty & Shopping',
       url: 'articles/seoul-spring-cherry-blossom-guide.html',
