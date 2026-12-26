@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seoul in spring: cherry blossoms, timing, crowd strategy and packing',
+      category: 'Beauty & Shopping',
+      url: 'articles/seoul-spring-cherry-blossom-guide.html',
+      excerpt: 'Spring in Seoul: the Korea Meteorological Administration\u2019s average bloom dates and the last four years, Yeouido\u2019s 1.7 km Yunjung-ro, Seokchon Lake, palace spring hours and closures, the N Seoul Tower closure, crowd strategy, dust and pollen kit, the 2027 holidays, a three-day route and costs.'
+    },
+    {
       title: 'Hongdae, Yeonnam-dong and Mangwon: a day across west Seoul',
       category: 'Neighborhoods',
       url: 'articles/hongdae-yeonnam-mangwon-west-seoul-guide.html',
