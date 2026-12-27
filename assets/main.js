@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'The DMZ from Seoul: Paju’s Third Tunnel, Dora Observatory and the Panmunjom question',
+      category: 'Neighborhoods',
+      url: 'articles/dmz-day-trip-from-seoul-guide.html',
+      excerpt: 'DMZ day trip from Seoul in 2026–27: why Panmunjom (JSA) is still closed, Paju’s DMZ Peace Tour fares from 1 January 2027 (₩12,000 on foot, ₩15,000 with the tunnel lift), departures and the January walk-up rule, passport and photography rules, the Third Tunnel, Dora Observatory, Unification Village, the Peace Gondola and Camp Greaves, and the Odusan and Aegibong observatories.'
+    },
+    {
       title: 'Leaving Seoul: Incheon Airport check-in, tax refund, luggage and departure-day guide',
       category: 'Travel Essentials',
       url: 'articles/seoul-departure-day-incheon-airport-tax-refund-luggage-guide.html',
