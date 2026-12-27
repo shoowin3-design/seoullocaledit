@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Leaving Seoul: Incheon Airport check-in, tax refund, luggage and departure-day guide',
+      category: 'Travel Essentials',
+      url: 'articles/seoul-departure-day-incheon-airport-tax-refund-luggage-guide.html',
+      excerpt: 'Departure day at Incheon Airport in 2026–27: T1 and T2 airlines after Asiana moved to Terminal 2, how early to arrive, check-in cut-offs and SmartPass, the Seoul Station City Airport Terminal, luggage storage and same-day delivery, tax-refund kiosks and customs checks, kimchi and liquids, power-bank rules for 2026 and 2027, AREX and night buses, and Gimpo.'
+    },
+    {
       title: 'Korean noodles in Seoul: naengmyeon, kalguksu, jajangmyeon and how to order',
       category: 'Local Eats',
       url: 'articles/seoul-korean-noodles-guide-naengmyeon-kalguksu-jajangmyeon.html',
