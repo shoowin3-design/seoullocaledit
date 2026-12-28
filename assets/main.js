@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seoul in autumn: foliage timing, ginkgo streets, palaces and October–November planning',
+      category: 'Beauty & Shopping',
+      url: 'articles/seoul-autumn-foliage-guide-october-november.html',
+      excerpt: 'Autumn in Seoul: October and November temperatures and sunset times, when the maples and ginkgoes peak on Bukhansan and in the city, palace hours and Changdeokgung Huwon booking, Deoksugung’s stone-wall road, ginkgo streets, Seoul Forest, Olympic Park, Seonyudo, Haneul Park’s silver grass festival, Namsan, Hwadam Forest, the season’s festivals, crowd timing, autumn food prices, a three-day route and costs.'
+    },
+    {
       title: 'The DMZ from Seoul: Paju’s Third Tunnel, Dora Observatory and the Panmunjom question',
       category: 'Neighborhoods',
       url: 'articles/dmz-day-trip-from-seoul-guide.html',
