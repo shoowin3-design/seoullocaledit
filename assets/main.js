@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Korean soups and stews: jjigae, tang and how to order them',
+      category: 'Local Eats',
+      url: 'articles/korean-soups-stews-guide-jjigae-tang.html',
+      excerpt: 'Korean soups and stews explained: guk, tang, jjigae and jeongol; doenjang jjigae, kimchi jjigae, sundubu, budae jjigae and yukgaejang; seolleongtang, gomtang, galbitang and samgyetang with the 2027 boknal dates (20 July, 30 July, 9 August); gamjatang and dakhanmari; how to eat a bowl, ordering phrases, Seoul old houses, 2026 prices and five mistakes.'
+    },
+    {
       title: 'Seoul’s Confucian shrines: how to visit Jongmyo, Munmyo and Sajikdan',
       category: 'K-Pop & K-Drama',
       url: 'articles/seoul-confucian-shrines-jongmyo-munmyo-sajikdan-guide.html',
