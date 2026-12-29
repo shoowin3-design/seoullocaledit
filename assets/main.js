@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seoul’s Confucian shrines: how to visit Jongmyo, Munmyo and Sajikdan',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/seoul-confucian-shrines-jongmyo-munmyo-sajikdan-guide.html',
+      excerpt: 'Seoul’s three Confucian state shrines: Jongmyo for the royal ancestors (2027 rites on 2 May and 6 November, free on Wednesdays, time-slot tours and English times), Munmyo at Sungkyunkwan with its restored Daeseongjeon and Seokjeon, Sajikdan and the Sajik Daeje on 25 September 2027, a half-day walking route, etiquette and costs.'
+    },
+    {
       title: 'Seoul in autumn: foliage timing, ginkgo streets, palaces and October–November planning',
       category: 'Beauty & Shopping',
       url: 'articles/seoul-autumn-foliage-guide-october-november.html',
