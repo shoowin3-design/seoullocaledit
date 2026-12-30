@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Incheon in a day: Chinatown, the open port and the sea',
+      category: 'Neighborhoods',
+      url: 'articles/incheon-day-trip-chinatown-open-port-wolmido-guide.html',
+      excerpt: 'A day trip from Seoul to old Incheon on Line 1: Incheon Chinatown and jajangmyeon, gonggalppang and dakgangjeong at Sinpo Market; Songwol-dong Fairy Tale Village; Freedom Park; the five open-port museums for ₩3,400; Wolmido and the Wolmi Sea Train (₩11,000 weekday, closed Mondays); Songdo Central Park and the National Museum of World Writing; fares, hours and five mistakes.'
+    },
+    {
       title: 'Korean public holidays: Seollal, Chuseok and what closes when',
       category: 'Travel Essentials',
       url: 'articles/seoul-public-holidays-seollal-chuseok-closures-guide.html',
