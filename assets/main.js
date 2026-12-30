@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Korean public holidays: Seollal, Chuseok and what closes when',
+      category: 'Travel Essentials',
+      url: 'articles/seoul-public-holidays-seollal-chuseok-closures-guide.html',
+      excerpt: 'Korean public holidays 2027: Seollal on 7 February (holiday 6–9 February, substitute day 9 February) and Chuseok on 15 September (holiday 14–16 September); how substitute holidays work; Seollal and Chuseok customs and food; what closes and what stays open; free palace opening during the holidays; Korail holiday ticket sale, toll-free expressways and extended Seoul last trains; a week-by-week plan and five mistakes.'
+    },
+    {
       title: 'Korean soups and stews: jjigae, tang and how to order them',
       category: 'Local Eats',
       url: 'articles/korean-soups-stews-guide-jjigae-tang.html',
