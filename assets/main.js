@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Hanyangdoseong: walking Seoul’s 600-year-old city wall, section by section',
+      category: 'K-Pop & K-Drama',
+      url: 'articles/hanyangdoseong-seoul-city-wall-walking-guide.html',
+      excerpt: 'The Seoul City Wall: 18.627 km built from 1396 over Bugaksan, Inwangsan, Namsan and Naksan, about 70% surviving. The six numbered sections — Baegak (4.7 km, seasonal hours), Naksan (2.1 km), Heunginjimun (1.8 km), Namsan (4.2 km), Sungnyemun (1.8 km) and Inwangsan (4.0 km) — the eight gates including Sukjeongmun, Heunginjimun, Sungnyemun and lost Donuimun, the inscribed stones, the Hanyangdoseong Museum, free completion certificate and stamp tour, and the UNESCO decision due July 2027.'
+    },
+    {
       title: 'Seoul in summer: monsoon rain, heat and how locals stay cool',
       category: 'Beauty & Shopping',
       url: 'articles/seoul-summer-guide-june-august.html',
