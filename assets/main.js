@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seoul in summer: monsoon rain, heat and how locals stay cool',
+      category: 'Beauty & Shopping',
+      url: 'articles/seoul-summer-guide-june-august.html',
+      excerpt: 'Summer in Seoul, June to August: the jangma monsoon (normal 25 June–26 July; 2026: 1–26 July) and July’s 414 mm of rain, the new 2026 heat, severe-heat and tropical-night warnings, cooling shelters and shade, Cheonggyecheon, the Han River pools (₩3,000–5,000; Jamwon closed in 2026) and the ₩3,000 Hangang Bus, summer palace hours (Deoksugung and Changgyeonggung until 21:00; Jongmyo general admission July–August), rainy-day museums, the Hangang Festival, Seoul Summer Beach, naengmyeon, bingsu and the three bok days.'
+    },
+    {
       title: 'Incheon in a day: Chinatown, the open port and the sea',
       category: 'Neighborhoods',
       url: 'articles/incheon-day-trip-chinatown-open-port-wolmido-guide.html',
