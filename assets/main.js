@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Korean seafood in Seoul: hoe, grilled fish, crab and the fish market',
+      category: 'Local Eats',
+      url: 'articles/seoul-korean-seafood-guide-hoe-grilled-fish-crab.html',
+      excerpt: 'Korean seafood in Seoul: how Noryangjin fish market works — buy at a first-floor stall, pay a ₩4,000–6,000 table fee at a restaurant on the second or fifth floor, add a stew or steaming fee — plus what hoe, sekkosi, mulhoe, saengseon-gui and agujjim are, the Jongno 5-ga grilled-fish alley, the Sinsa monkfish lane, eel prices, snow crab and oyster seasons, 2026–27 prices and Korean ordering phrases.'
+    },
+    {
       title: 'Hanyangdoseong: walking Seoul’s 600-year-old city wall, section by section',
       category: 'K-Pop & K-Drama',
       url: 'articles/hanyangdoseong-seoul-city-wall-walking-guide.html',
