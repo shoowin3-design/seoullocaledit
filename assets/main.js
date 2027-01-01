@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Korean convenience stores: what to buy at CU, GS25 and 7-Eleven',
+      category: 'Travel Essentials',
+      url: 'articles/korean-convenience-store-guide-cu-gs25-7eleven.html',
+      excerpt: 'How Korean convenience stores work: the four chains CU, GS25, 7-Eleven and emart24, what to eat and what it costs in 2027, 1+1 and 2+1 promotions, T-money and tax refunds, half-price parcels, visitor services, the 11 medicines sold at registered 24-hour stores, and the rules nobody tells you.'
+    },
+    {
       title: 'Korean seafood in Seoul: hoe, grilled fish, crab and the fish market',
       category: 'Local Eats',
       url: 'articles/seoul-korean-seafood-guide-hoe-grilled-fish-crab.html',
