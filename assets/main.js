@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Gapyeong and Chuncheon: Nami Island, gardens and dakgalbi in a day',
+      category: 'Neighborhoods',
+      url: 'articles/gapyeong-chuncheon-day-trip-from-seoul.html',
+      excerpt: 'A day trip from Seoul to Gapyeong and Chuncheon on the ITX-Cheongchun: Nami Island tickets and ferry times (₩19,000 with the round-trip boat), the Garden of Morning Calm winter light festival, Petite France, Jaraseom, Jade Garden, the Samaksan Lake Cable Car and Chuncheon dakgalbi alley — fares, bus routes and 2027 winter hours.'
+    },
+    {
       title: 'Korean convenience stores: what to buy at CU, GS25 and 7-Eleven',
       category: 'Travel Essentials',
       url: 'articles/korean-convenience-store-guide-cu-gs25-7eleven.html',
