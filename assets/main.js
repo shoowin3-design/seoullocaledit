@@ -65,6 +65,12 @@
 
   var searchIndex = [
     {
+      title: 'Seoul after dark: where to shop late, and what is actually open',
+      category: 'Beauty & Shopping',
+      url: 'articles/seoul-night-shopping-late-night-guide.html',
+      excerpt: 'Seoul night shopping, district by district: Myeongdong street-food carts and shop hours, Namdaemun arcades that close at six, Cheonggyecheon after dark, Dongdaemun malls open to midnight, 2 a.m. and 5 a.m., late-night pharmacies, last trains, Owl buses and the night taxi tariff — checked January 2027.'
+    },
+    {
       title: 'Gapyeong and Chuncheon: Nami Island, gardens and dakgalbi in a day',
       category: 'Neighborhoods',
       url: 'articles/gapyeong-chuncheon-day-trip-from-seoul.html',
